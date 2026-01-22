@@ -1,0 +1,1 @@
+insert into  student values(21,'cse','kores@122','rakesh');
